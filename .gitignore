@@ -1,0 +1,20 @@
+# Database Configuration
+config.php
+
+# User Uploads (Images/Logs)
+assets/uploads/
+assets/uploads/records/
+
+# Environment Files
+.env
+
+# XAMPP/Operating System Files
+.DS_Store
+Thumbs.db
+
+# Database Dumps
+*.sql
+
+# Logs
+error_log
+*.log
